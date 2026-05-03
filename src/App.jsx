@@ -100,7 +100,7 @@ export default function FarmerAdvisory() {
       setLoading(true);
 
       // ✅ Calls your local server — API key stays hidden on backend
-      const resp = await fetch("http://localhost:3000/chat", {
+      const resp = await fetch("https://test-backend-flax.vercel.app", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
