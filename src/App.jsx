@@ -293,7 +293,7 @@ export default function FarmerAdvisory() {
             ➤
           </button>
         </div>
-        <div style={s.foot}>Powered by Claude AI · 10+ Languages · Free for Farmers</div>
+        <div style={s.foot}>· 10+ Languages · Free for Farmers</div>
       </div>
     </div>
   );
